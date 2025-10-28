@@ -1,0 +1,21 @@
+{
+    "name": "berkeley-sync-ts",
+    "version": "1.0.0",
+    "description": "Simulación algoritmo Berkeley en Node + TypeScript",
+    "main": "dist/master.js",
+    "scripts": {
+      "build": "tsc",
+      "start:master": "ts-node src/master.ts",
+      "start:node": "ts-node src/node.ts",
+      "start:master:prod": "node dist/master.js",
+      "start:node:prod": "node dist/node.js"
+    },
+    "dependencies": {
+    },
+    "devDependencies": {
+      "@types/node": "^20.0.0",
+      "ts-node": "^10.9.1",
+      "typescript": "^5.0.0"
+    }
+  }
+  
